@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>zztt920 - 作品集</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="avatar">Z</div>
+      <div>
+        <h1>zztt920</h1>
+        <p class="tagline">数据科学 · AI 工程 · 全栈开发</p>
+        <nav class="nav"><a href="index.html">首页</a> · <a href="projects.html">项目</a> · <a href="about.html">关于</a></nav>
+      </div>
+    </header>
+    <section>
+      <h2>精选项目</h2>
+      <div class="grid" id="projects-grid"></div>
+    </section>
+    <footer class="footer">© 2026 zztt920 · 联系：<a href="mailto:example@example.com">example@example.com</a></footer>
+  </main>
+  <script>
+  const projects = [
+    {id:'multi-agent-collab',title:'multi-agent-collab',desc:'多智能体协作系统：Coordinator+Designer/Developer/Review',tech:['Python','Node.js'],repo:'https://github.com/zztt920/multi-agent-collab'},
+    {id:'WeChat-AI-SCRM',title:'WeChat-AI-SCRM',desc:'微信私域 AI SCRM：客服、推荐、海报生成',tech:['Docker','Python'],repo:'https://github.com/zztt920/WeChat-AI-SCRM'},
+    {id:'AI-',title:'AI游戏系统原型设计器',desc:'基于 GPT 的游戏系统原型设计自动化工具',tech:['Python','GPT'],repo:'https://github.com/zztt920/AI-'},
+    {id:'ecommerce',title:'电商促销效果归因与预测',desc:'XGBoost/Prophet 模型与可视化',tech:['Python','Flask','ECharts'],repo:'https://github.com/zztt920/-E-commerce-Promotion-Effect-Attribution-and-Prediction-System'},
+    {id:'111',title:'111 (Dirmap)',desc:'高级目录扫描工具',tech:['Go','Python'],repo:'https://github.com/zztt920/111'},
+    {id:'DocxFormatMigrator',title:'DocxFormatMigrator',desc:'Docx 格式迁移工具（占位）',tech:['Python'],repo:'https://github.com/zztt920/DocxFormatMigrator'},
+    {id:'smart-job-hunter',title:'smart-job-hunter',desc:'智能招聘助手（占位）',tech:['Python'],repo:'https://github.com/zztt920/smart-job-hunter'},
+    {id:'placeholder',title:'其它项目',desc:'更多项目，待补充',tech:[],repo:'#'}
+  ];
+  const grid = document.getElementById('projects-grid');
+  projects.forEach(p=>{
+    const card=document.createElement('a');card.className='card';card.href='projects/'+p.id+'.html';card.innerHTML=`<h3>${p.title}</h3><p class="muted">${p.desc}</p><p class="tech">${p.tech.join(' · ')}</p>`;grid.appendChild(card);
+  });
+  </script>
+</body>
+</html>
